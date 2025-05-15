@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-white text-secondary-900 dark:bg-secondary-900 dark:text-gray-50;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-medium leading-tight;
+  }
+  
+  h1 {
+    @apply text-3xl sm:text-4xl md:text-5xl;
+  }
+  
+  h2 {
+    @apply text-2xl sm:text-3xl md:text-4xl;
+  }
+  
+  h3 {
+    @apply text-xl sm:text-2xl md:text-3xl;
+  }
+  
+  h4 {
+    @apply text-lg sm:text-xl md:text-2xl;
+  }
+  
+  p {
+    @apply leading-relaxed;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .btn {
+    @apply inline-flex items-center justify-center px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+  
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white focus:ring-primary-500 shadow-sm;
+  }
+  
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-secondary-700 border border-gray-300 focus:ring-secondary-500 dark:bg-secondary-800 dark:hover:bg-secondary-700 dark:text-white dark:border-secondary-600;
+  }
+  
+  .btn-outline {
+    @apply border-2 border-primary-600 text-primary-600 hover:bg-primary-50 focus:ring-primary-500 dark:border-primary-400 dark:text-primary-400 dark:hover:bg-primary-900/20;
+  }
+  
+  .card {
+    @apply bg-white dark:bg-secondary-800 rounded-xl shadow-card hover:shadow-card-hover transition-shadow duration-300;
+  }
+  
+  .glass-card {
+    @apply backdrop-blur-md rounded-xl shadow-glass border border-white/20 dark:border-secondary-700/20;
+    @apply bg-glass-card dark:bg-dark-glass-card;
+  }
+  
+  .input {
+    @apply w-full px-4 py-2 rounded-lg border border-gray-300 dark:border-secondary-600 bg-white dark:bg-secondary-800 text-secondary-900 dark:text-white shadow-sm;
+    @apply focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500 dark:focus:border-primary-500;
+    @apply placeholder:text-gray-400 dark:placeholder:text-gray-500;
+    @apply disabled:bg-gray-50 dark:disabled:bg-secondary-900 disabled:cursor-not-allowed;
+  }
+  
+  .label {
+    @apply block text-sm font-medium text-secondary-700 dark:text-gray-300 mb-1;
+  }
+
+  /* Legal Pages Specific Styles */
+  .legal-content {
+    @apply prose dark:prose-invert max-w-none;
+  }
+
+  .legal-content h2 {
+    @apply text-2xl font-semibold text-secondary-900 dark:text-white mt-8 mb-4;
+  }
+
+  .legal-content h3 {
+    @apply text-xl font-medium text-secondary-900 dark:text-white mt-6 mb-3;
+  }
+
+  .legal-content p {
+    @apply text-secondary-600 dark:text-gray-400 mb-4;
+  }
+
+  .legal-content ul {
+    @apply list-disc list-inside mb-4 space-y-2;
+  }
+
+  .legal-content li {
+    @apply text-secondary-600 dark:text-gray-400;
+  }
+
+  .legal-content a {
+    @apply text-primary-600 dark:text-primary-400 hover:underline;
+  }
+
+  /* Mobile Responsive Enhancements */
+  @media (max-width: 640px) {
+    .container-custom {
+      @apply px-4;
+    }
+
+    .card {
+      @apply p-4;
+    }
+
+    .btn {
+      @apply text-sm px-3 py-2;
+    }
+
+    .legal-content h2 {
+      @apply text-xl;
+    }
+
+    .legal-content h3 {
+      @apply text-lg;
+    }
+
+    .legal-content p, .legal-content li {
+      @apply text-sm;
+    }
+  }
+}
+
+/* Animation Classes */
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.slide-up {
+  animation: slideUp 0.3s ease-in-out;
+}
+
+.slide-in-right {
+  animation: slideInRight 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(20px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
