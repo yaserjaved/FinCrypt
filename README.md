@@ -2,6 +2,8 @@
 
 My B.Sc. Computer Science project (Osmania University). Live demo: https://fincryptai.netlify.app/
 
+![FinCrypt landing page](docs/screenshot.png)
+
 FinCrypt is a modern blockchain framework that combines artificial intelligence with secure payment infrastructure for efficient cross-border transactions.
 
 ## Features
