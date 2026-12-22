@@ -1,5 +1,7 @@
 # FinCrypt - AI-Integrated Blockchain Framework
 
+My B.Sc. Computer Science project (Osmania University). Live demo: https://fincryptai.netlify.app/
+
 FinCrypt is a modern blockchain framework that combines artificial intelligence with secure payment infrastructure for efficient cross-border transactions.
 
 ## Features
@@ -33,8 +35,8 @@ FinCrypt is a modern blockchain framework that combines artificial intelligence 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/fincrypt.git
-   cd fincrypt
+   git clone https://github.com/Yaser-07/FinCrypt.git
+   cd FinCrypt
    ```
 
 2. Install dependencies:
