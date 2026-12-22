@@ -37,7 +37,7 @@ FinCrypt is a modern blockchain framework that combines artificial intelligence 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Yaser-07/FinCrypt.git
+   git clone https://github.com/yaserjaved/FinCrypt.git
    cd FinCrypt
    ```
 
